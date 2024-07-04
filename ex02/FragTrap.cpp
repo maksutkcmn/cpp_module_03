@@ -3,19 +3,19 @@
 FragTrap::FragTrap(std::string name)
 {
 	_name = name;
-	_attackDamage = 20;
+	_attackDamage = 30;
 	_hitPoints = 100;
-	_energyPoints = 50;
-	std::cout<<"FragTrap "<<"Constructor Called"<<std::endl;
+	_energyPoints = 100;
+	std::cout << "FragTrap " << "Constructor Called" << std::endl;
 }
 
 FragTrap::FragTrap()
 {
 	_name = "FragTrap";
-	_attackDamage = 20;
+	_attackDamage = 30;
 	_hitPoints = 100;
-	_energyPoints = 50;
-	std::cout<<"FragTrap Constructor Called"<<std::endl;
+	_energyPoints = 100;
+	std::cout << "FragTrap Constructor Called" << std::endl;
 }
 
 FragTrap::FragTrap(FragTrap &copy)
@@ -24,7 +24,7 @@ FragTrap::FragTrap(FragTrap &copy)
 	_attackDamage = copy._attackDamage;
 	_hitPoints = copy._hitPoints;
 	_energyPoints = copy._energyPoints;
-	std::cout<<"FragTrap Copy Constructor Called"<<std::endl;
+	std::cout << "FragTrap Copy Constructor Called" << std::endl;
 }
 
 FragTrap &FragTrap::operator=(FragTrap &copy)
@@ -39,10 +39,10 @@ FragTrap &FragTrap::operator=(FragTrap &copy)
 
 FragTrap::~FragTrap()
 {
-	std::cout<<"FragTrap Destructor Called"<<std::endl;
+	std::cout << "FragTrap Destructor Called" << std::endl;
 }
 
 void FragTrap::highFivesGuys()
 {
-	std::cout<<"FragTrap "<<_name<<" is asked for a high fives!"<<std::endl;
+	std::cout << "FragTrap " << _name << " is asked for a high fives!" << std::endl;
 }
