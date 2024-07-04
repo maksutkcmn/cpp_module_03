@@ -46,7 +46,7 @@ void ClapTrap::attack(const std::string& target)
 {
 	if (_energyPoints > 0 || _hitPoints > 0)
 	{
-		std::cout<<"ClapTrap "<<_name<<" attacks "<<target<<" cousing "<<_attackDamage<<" points of damage!"<<std::endl;
+		std::cout<<"ClapTrap "<<_name<<" attacks "<<target<<", cousing "<<_attackDamage<<" points of damage!"<<std::endl;
 		_energyPoints--;
 	}
 	else if (_hitPoints <= 0)
